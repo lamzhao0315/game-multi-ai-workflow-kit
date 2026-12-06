@@ -1,0 +1,38 @@
+# ==============================================================================
+# 游戏研发通用忽略规则模板（v1.2-rc.3）
+# 原则：绝不使用会误吞 inbox_raw/、docs/、art/ 真实原件的宽泛全局词（如 *.bak、Build/、Saved/）。
+# 引擎缓存段默认注释，待开启独立「工程授权开关」并锁定引擎根目录后再取消注释并锚定路径。
+# ==============================================================================
+
+# --- 1. 操作系统与办公锁文件（安全全局排除） ---
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.docx~
+
+# --- 2. 已确认的 DCC 自动备份，仅限制作目录 ---
+# 确认实际制作根目录后，按需改写并取消所需行的注释。
+# /art_src/**/*.blend1
+# /art_src/**/*.blend2
+# /art_src/**/*.autosave
+
+# --- 3. 引擎本地缓存（按需取消注释，并将示例 /godot/、/unity/ 或 /unreal/ 前缀换成仓库内实际根路径） ---
+# [Godot] 示例（假设工程根目录为 /godot/）：
+# /godot/.godot/
+# 若有额外生成文件，仅排除确认过的生成目录，保留翻译源资源。
+
+# [Unity] 示例（假设工程根目录为 /unity/）：
+# /unity/[Ll]ibrary/
+# /unity/[Tt]emp/
+# /unity/[Oo]bj/
+# /unity/[Bb]uild/
+# /unity/[Bb]uilds/
+# /unity/[Ll]ogs/
+# /unity/[Uu]ser[Ss]ettings/
+
+# [Unreal Engine] 示例（假设工程根目录为 /unreal/）：
+# /unreal/Binaries/
+# /unreal/DerivedDataCache/
+# /unreal/Intermediate/
+# /unreal/Saved/
