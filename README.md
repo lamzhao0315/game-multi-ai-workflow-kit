@@ -1,5 +1,7 @@
 # Game Multi-AI Workflow Kit（游戏研发多 AI 协作与 Git 版本治理开源套件）
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+
 > **版本**：v1.2-rc.3  
 > **定位**：面向独立游戏开发者、零代码游戏主创与中小研发团队的多 AI 协作与 Git 版本治理开源框架。  
 > **适用阶段**：立项调研、玩法原型、世界观与关卡内容量产、美术与视听管线、后期引擎工程，以及中后期竞品研究、玩家试玩调研与商业宣发上线。
@@ -81,6 +83,12 @@ game-multi-ai-workflow-kit/
 
 ### 开源许可与版权说明
 
-框架材料采用 [MIT 许可证](./LICENSE)。复制或实质复用模板时，保留 [模板的第三方许可告知](./templates/THIRD_PARTY_NOTICES.md) 中完整的署名与许可文本。发行前由权利人核实署名。
+框架材料采用 [MIT 许可证](./LICENSE)，署名为 lamzhao0315 (烧肉)。复制或实质复用模板时，保留 [模板的第三方许可告知](./templates/THIRD_PARTY_NOTICES.md) 中完整的署名与许可文本。
 
 游戏自身的设计、代码、美术、音频以及采购或合作制作的内容，分别依实际权属、合同与适用许可处理。团队只可对自己有权授权的部分另作许可声明。
+
+**English**
+
+Framework materials are licensed under the [MIT License](./LICENSE). Copyright attribution: lamzhao0315 (烧肉). When copying or substantially reusing the templates, retain the complete attribution and license text in the [third-party notices](./templates/THIRD_PARTY_NOTICES.md).
+
+The game's own design, code, art, audio, and procured or collaborative content are handled according to actual ownership, contracts, and applicable licenses. A team may make a separate license statement only for the parts it has the right to license.
