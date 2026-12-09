@@ -2,6 +2,10 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
+**[简体中文](#简体中文) | [English](#english)**
+
+## 简体中文
+
 > **版本**：v1.2-rc.3  
 > **定位**：面向独立游戏开发者、零代码游戏主创与中小研发团队的多 AI 协作与 Git 版本治理开源框架。  
 > **适用阶段**：立项调研、玩法原型、世界观与关卡内容量产、美术与视听管线、后期引擎工程，以及中后期竞品研究、玩家试玩调研与商业宣发上线。
@@ -87,7 +91,90 @@ game-multi-ai-workflow-kit/
 
 游戏自身的设计、代码、美术、音频以及采购或合作制作的内容，分别依实际权属、合同与适用许可处理。团队只可对自己有权授权的部分另作许可声明。
 
-**English**
+## English
+
+**Game Multi-AI Workflow Kit (Open-Source Kit for Multi-AI Collaboration and Git Version Governance in Game Development)**
+
+> **Version**: v1.2-rc.3  
+> **Positioning**: An open-source framework for multi-AI collaboration and Git version governance, for indie game developers, no-code game creative leads, and small and medium-sized development teams.  
+> **Applicable stages**: Project-initiation research, gameplay prototypes, mass production of worldview and level content, art and audiovisual pipelines, later-stage engine engineering, and, in the middle and later stages, competitor research, player playtest research, and commercial publicity and launch.
+
+### Why build this open-source kit?
+
+When game development brings in multiple AIs at the same time (writing design docs, drawing concept art, breaking down competitors, and writing code), what most easily gets out of control over multiple rounds of iteration is often not model intelligence, but **the lack of a governance structure**:
+
+- Settings stated in different conversations contradict each other (old mechanics and new rules coexist);
+- Every time a new window is opened, the full master document is pasted again, which dilutes attention, misses premises, or leads to invented settings;
+- Asking an AI to "polish the wording" results in it rewriting, in passing, plot that was deliberately left blank, or rules that were locked;
+- Drafts are frequently lost between multiple computers and web chat histories, and the single current distribution baseline cannot be found.
+
+This kit provides a governance approach that is **ready to use out of the box, role-decoupled, and no-code-friendly**: **the Git cloud mainline is the sole distribution baseline, the Pull Request is the human creative lead's review gate, and fixed-filename slices plus stable logic IDs drive precise multi-AI collaboration.**
+
+### Kit directory overview (29 files in total)
+
+```text
+game-multi-ai-workflow-kit/
+├── README.md                                  # This file: open-source repository entry and quick start
+├── FRAMEWORK_GUIDE.md                         # Complete general methodology, the seven default iron rules, the configuration table, and the reference-mapping appendix (can be forwarded as a single file)
+├── INCUBATOR_SKILL.md                         # Core: new-project skeleton incubator (initializes the target repository skeleton after five rounds of interviews)
+├── LICENSE                                    # MIT open-source license
+└── templates/                                 # 100% desensitized blank repository skeleton for a new game (25 files in total)
+    ├── AGENTS.md                              # Automatic entry protocol for the coordinating repository-connected Agent
+    ├── README_TEMPLATE.md                     # Front-page template for a new game repository
+    ├── THIRD_PARTY_NOTICES.md                 # MIT license notice when a derivative project reuses this framework's templates
+    ├── .gitignore_TEMPLATE                    # General ignore-rule template for game development (engine-cache sections are anchored and enabled as needed)
+    ├── archive/README.md                      # Notes for the historical archive area (existing files are 100% read-only)
+    ├── inbox_raw/收件说明.md                   # Notes for the independent original-retention area (append-only in daily use + an outlet for handling mistaken uploads)
+    ├── docs/                                  # Skeleton of the current body-text directories (includes zero-byte .gitkeep files)
+    │   ├── 01_core/.gitkeep
+    │   ├── 02_content/.gitkeep
+    │   ├── 03_art/.gitkeep
+    │   ├── 04_research_biz/.gitkeep
+    │   └── 05_tech/.gitkeep                   # Formal technical-specification source directory after engineering authorization is enabled
+    ├── art/.gitkeep                           # Directory for lightweight visual references and preview images (zero-byte .gitkeep)
+    └── skill/                                 # Current AI working layer (fixed filenames)
+        ├── 项目_Skill总则.md
+        ├── 项目_Skill使用说明书.md
+        ├── 项目_逻辑ID收录清单.md
+        ├── 项目_交叉校验与冲突排查清单.md
+        ├── slices/
+        │   ├── 切片目录.md
+        │   ├── 切片_协作规范.md
+        │   ├── 切片_核心系统.md
+        │   ├── 切片_内容与关卡.md
+        │   ├── 切片_美术与视觉.md
+        │   ├── 切片_调研与商业.md
+        │   └── 切片_技术与引擎规范.md
+        └── modules/
+            └── workbench_v2_2/                # On-demand module for spatial and level visual anchors
+                ├── game_room_workbench_universal_v2_2.html
+                └── workbench_v2_2_universal_ai_manual.md
+```
+
+### Quick start
+
+Read the [single-file methodology guide](./FRAMEWORK_GUIDE.md) first. It can be forwarded on its own. When a working layer needs to be generated for a new game, then choose one method.
+
+**Incubate with AI.** Explicitly ask the AI to "initialize the target repository skeleton", and provide the same-version guide, the [incubator](./INCUBATOR_SKILL.md), and the complete `templates/`. A pure web client can directly upload the guide and the accompanying full Markdown collection, or provide the complete unzipped directory. When only reviewing, note "read-only quality check". If the guide is missing, the templates are missing, or the version does not match, complete at most the interview and the configuration table, and wait for the gaps to be filled. The target remote repository is created by the creative lead. When the target, identity, and write permission have been verified and all four server-side live tests have passed, open a PR on the task branch after this confirmation; in every other case, deliver only candidate files offline. If no target repository exists yet, the offline files can still be received first.
+
+**Copy by hand.**
+
+1. In a separate temporary directory, copy all 25 files under `templates/`, including the 6 zero-byte placeholders and `THIRD_PARTY_NOTICES.md`. Rename `README_TEMPLATE.md` and `.gitignore_TEMPLATE` to `README.md` and `.gitignore` respectively.
+2. Fill in the 17 configuration items in the general rules. The prefix may keep using `项目`, or a short name may be chosen that contains only Chinese characters, ASCII English letters, digits, underscores, or hyphens. Replace filenames and all Markdown references in sync, and check the GFM relative-link count and each target. Custom ID prefixes and iron-rule exceptions propagate according to the incubator's configuration mapping; module switches are synced to the catalog and the slices; when the engineering root is unset, keep the cache comments. Once the target repository is determined, the project README and the usage manual must generate the same clickable Releases link.
+3. When the target repository is absolutely empty, the creative lead first makes one minimal baseline commit, for example placing only a placeholder README. Then, the same as for a repository that already has a default branch, cut a task branch from the actual default branch. Compare same-named files first, then place the approved new or merged content. When the pre-existing repository has not been seen offline, mark paths in the temporary directory as "pending comparison".
+4. The creative lead commits, pushes, and opens a PR on the task branch, and merges after review. Unchanged existing files are kept; files that already have history are read-only. After the templates are first checked into the repository, day-to-day work follows the project manual to receive packages and submit deliverables.
+
+### Seven default iron rules at a glance
+
+1. **Cloud distribution baseline system**: After the default main branch is merged, it can immediately serve as the cloud distribution baseline, and the local mirror aligns through Fetch / Pull; an entry's real effect is determined by its source, level (L1–L4), status, applicable scope, and promotion ruling.
+2. **Passphrase-triggered PR gate and honest permission boundaries**: Do not touch the repository during the discussion period; on initialization, determine the single mode first and then display the passphrase; distinguish four categories of authorization and a separate one-time export; clearly distinguish "client-side auxiliary limits" from "repository-level hard isolation", which must be certified by four server-side live tests.
+3. **Three-level revision authorization and original-manuscript audit**: Formatting and typos are changed directly; changes involving settings, order, or deliberate blanks must be reported and decided first, and the PR must include "target repository + intake number + candidate version number or summary + external original sentence → candidate sentence → basis of the creative lead's decision" (desensitize first for a public repository); it is strictly forbidden to overturn locked intent on one's own.
+4. **Stable logic IDs and anti-bloat package dispatch**: The working layer uses fixed filenames, and design entities keep permanent logic IDs; a dispatched package records the exact commit number, and about 8,000 characters (including Markdown) is the soft split hint line; cutting off traceability is strictly forbidden, each of the first two lines of an ordinary submission chooses one of four states (pass / issue found / not verified / not applicable), and the third line lists items pending confirmation or is filled with "none". The three lines of an independent quality check state, respectively, the scope already checked, the evidence gaps, and the release judgment.
+5. **Independent `inbox_raw/` retention and public/private isolation**: Register a duplicate-preventing intake number + a candidate version number or summary + the original filename and byte count; before pushing, judge whether the content may be made public, and state in plain text the emergency outlet for handling mistaken uploads; accurately follow Git LFS billing and verification of the actual objects.
+6. **No-Word iron rule**: In daily work, maintain only `.md` and necessary project assets; do not automatically generate or maintain `.docx`; export a single time only when the creative lead explicitly requests it for external reading.
+7. **Refresh the manual on structural changes, and release with exact tags**: The manual and the README both point to the repository Releases entry page, and do not hand-write a hardcoded version number; a release is tagged from an exact Commit that has already been reviewed; engineering integration is driven by an independent authorization switch, and a stage name does not represent authorization.
+
+### Open-source license and copyright notice
 
 Framework materials are licensed under the [MIT License](./LICENSE). Copyright attribution: lamzhao0315 (烧肉). When copying or substantially reusing the templates, retain the complete attribution and license text in the [third-party notices](./templates/THIRD_PARTY_NOTICES.md).
 
