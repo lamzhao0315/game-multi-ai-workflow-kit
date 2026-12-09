@@ -15,7 +15,7 @@
 
 本套件提供一套**开箱即用、角色解耦、零代码友好**的治理方案：**以 Git 云端主线为唯一派发基线，以 Pull Request 为人类主创审稿门禁，以固定文件名切片＋稳定逻辑 ID 驱动多 AI 精准协同。**
 
-### 套件目录一览（共 27 个文件）
+### 套件目录一览（共 29 个文件）
 
 ```text
 game-multi-ai-workflow-kit/
@@ -23,7 +23,7 @@ game-multi-ai-workflow-kit/
 ├── FRAMEWORK_GUIDE.md                         # 完整通用方法论、七大默认铁律、配置表与参考映射附录（可单文件转发）
 ├── INCUBATOR_SKILL.md                         # 核心：新项目骨架孵化器（五轮访谈后初始化目标仓骨架）
 ├── LICENSE                                    # MIT 开源许可证
-└── templates/                                 # 100% 脱敏的新游戏空白仓库骨架（共 23 个文件）
+└── templates/                                 # 100% 脱敏的新游戏空白仓库骨架（共 25 个文件）
     ├── AGENTS.md                              # 统筹连库 Agent 自动入口协议
     ├── README_TEMPLATE.md                     # 新游戏仓库门面模板
     ├── THIRD_PARTY_NOTICES.md                 # 派生项目复用本框架模板时的 MIT 许可声明
@@ -42,14 +42,18 @@ game-multi-ai-workflow-kit/
         ├── 项目_Skill使用说明书.md
         ├── 项目_逻辑ID收录清单.md
         ├── 项目_交叉校验与冲突排查清单.md
-        └── slices/
-            ├── 切片目录.md
-            ├── 切片_协作规范.md
-            ├── 切片_核心系统.md
-            ├── 切片_内容与关卡.md
-            ├── 切片_美术与视觉.md
-            ├── 切片_调研与商业.md
-            └── 切片_技术与引擎规范.md
+        ├── slices/
+        │   ├── 切片目录.md
+        │   ├── 切片_协作规范.md
+        │   ├── 切片_核心系统.md
+        │   ├── 切片_内容与关卡.md
+        │   ├── 切片_美术与视觉.md
+        │   ├── 切片_调研与商业.md
+        │   └── 切片_技术与引擎规范.md
+        └── modules/
+            └── workbench_v2_2/                # 空间与关卡视觉锚点按需模块
+                ├── game_room_workbench_universal_v2_2.html
+                └── workbench_v2_2_universal_ai_manual.md
 ```
 
 ### 快速开始
@@ -60,7 +64,7 @@ game-multi-ai-workflow-kit/
 
 **手工复制。**
 
-1. 在独立临时目录复制 `templates/` 全部 23 个文件，包括 6 个零字节占位和 `THIRD_PARTY_NOTICES.md`。将 `README_TEMPLATE.md` 和 `.gitignore_TEMPLATE` 分别更名为 `README.md` 和 `.gitignore`。
+1. 在独立临时目录复制 `templates/` 全部 25 个文件，包括 6 个零字节占位和 `THIRD_PARTY_NOTICES.md`。将 `README_TEMPLATE.md` 和 `.gitignore_TEMPLATE` 分别更名为 `README.md` 和 `.gitignore`。
 2. 填写总则的 17 项配置。前缀可沿用 `项目`，也可选仅含汉字、ASCII 英文字母、数字、下划线或连字符的简称。同步替换文件名和所有 Markdown 引用，核 GFM 相对链接数量与每个目标。自定义 ID 前缀和铁律例外按孵化器的配置映射传播；模块开关同步到目录和切片，工程根未定时保留缓存注释。目标仓确定后，项目 README 与使用说明书须生成同一可点击的 Releases 链接。
 3. 目标仓绝对空时，主创先做一次最小基线提交，例如仅放占位 README。随后与已有默认分支的仓库相同，从实际默认分支切出任务分支。先对比同名文件，再放入核准的新增或合并内容。离线未见存量仓时，临时目录中的路径标“待比对”。
 4. 主创在任务分支 Commit、Push、开 PR，审阅后由主创合并。未改变的既有文件保留；已有历史文件只读。模板首次入库后，日常按项目说明书领包、交单。
