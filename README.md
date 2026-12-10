@@ -57,9 +57,9 @@ game-multi-ai-workflow-kit/
         │   ├── 切片_调研与商业.md
         │   └── 切片_技术与引擎规范.md
         └── modules/
-            └── workbench_v2_2/                # 空间与关卡视觉锚点按需模块
-                ├── game_room_workbench_universal_v2_2.html
-                └── workbench_v2_2_universal_ai_manual.md
+            └── workbench_v2_3/                # 空间与关卡视觉锚点按需模块
+                ├── game_room_workbench_universal_v2_3.html
+                └── workbench_v2_3_universal_ai_manual.md
 ```
 
 ### 快速开始
@@ -146,9 +146,9 @@ game-multi-ai-workflow-kit/
         │   ├── 切片_调研与商业.md
         │   └── 切片_技术与引擎规范.md
         └── modules/
-            └── workbench_v2_2/                # On-demand module for spatial and level visual anchors
-                ├── game_room_workbench_universal_v2_2.html
-                └── workbench_v2_2_universal_ai_manual.md
+            └── workbench_v2_3/                # On-demand module for spatial and level visual anchors
+                ├── game_room_workbench_universal_v2_3.html
+                └── workbench_v2_3_universal_ai_manual.md
 ```
 
 ### Quick start
