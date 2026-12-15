@@ -58,9 +58,9 @@ game-multi-ai-workflow-kit/
         │   ├── 切片_商业发行与知识产权.md   # 按需切片，不是设计真源
         │   └── 切片_技术与引擎规范.md
         └── modules/
-            └── workbench_r6_6/                # 空间与关卡视觉锚点按需模块
-                ├── game_room_workbench_universal_r6_6.html
-                └── workbench_r6_6_universal_ai_manual.md
+            └── workbench_r6_8/                # 空间与关卡视觉锚点按需模块
+                ├── game_room_workbench_universal_r6_8.html
+                └── workbench_r6_8_universal_ai_manual.md
 ```
 
 `切片_商业发行与知识产权.md` 是按需切片，不是设计真源。只有出现新来源、用途变化、外部提交、合同承诺、争议或授权到期时，才打开其中对应段落。没有这些触发的常规内部设计不整段加载。
@@ -150,9 +150,9 @@ game-multi-ai-workflow-kit/
         │   ├── 切片_商业发行与知识产权.md   # On-demand slice; not a design source of truth
         │   └── 切片_技术与引擎规范.md
         └── modules/
-            └── workbench_r6_6/                # On-demand module for spatial and level visual anchors
-                ├── game_room_workbench_universal_r6_6.html
-                └── workbench_r6_6_universal_ai_manual.md
+            └── workbench_r6_8/                # On-demand module for spatial and level visual anchors
+                ├── game_room_workbench_universal_r6_8.html
+                └── workbench_r6_8_universal_ai_manual.md
 ```
 
 `切片_商业发行与知识产权.md` is an on-demand slice, not a design source of truth. Open only the relevant part when there is a new source, a change of use, an external submission, a contractual commitment, a dispute, or a license expiry. Routine internal design without one of these triggers does not load the slice as a whole.
