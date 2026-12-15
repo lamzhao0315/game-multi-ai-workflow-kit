@@ -21,7 +21,7 @@
 
 本套件提供一套**开箱即用、角色解耦、零代码友好**的治理方案：**以 Git 云端主线为唯一派发基线，以 Pull Request 为人类主创审稿门禁，以固定文件名切片＋稳定逻辑 ID 驱动多 AI 精准协同。**
 
-### 套件目录一览（共 29 个文件）
+### 套件目录一览（共 30 个文件）
 
 ```text
 game-multi-ai-workflow-kit/
@@ -29,7 +29,7 @@ game-multi-ai-workflow-kit/
 ├── FRAMEWORK_GUIDE.md                         # 完整通用方法论、七大默认铁律、配置表与参考映射附录（可单文件转发）
 ├── INCUBATOR_SKILL.md                         # 核心：新项目骨架孵化器（五轮访谈后初始化目标仓骨架）
 ├── LICENSE                                    # MIT 开源许可证
-└── templates/                                 # 100% 脱敏的新游戏空白仓库骨架（共 25 个文件）
+└── templates/                                 # 100% 脱敏的新游戏空白仓库骨架（共 26 个文件）
     ├── AGENTS.md                              # 统筹连库 Agent 自动入口协议
     ├── README_TEMPLATE.md                     # 新游戏仓库门面模板
     ├── THIRD_PARTY_NOTICES.md                 # 派生项目复用本框架模板时的 MIT 许可声明
@@ -55,12 +55,15 @@ game-multi-ai-workflow-kit/
         │   ├── 切片_内容与关卡.md
         │   ├── 切片_美术与视觉.md
         │   ├── 切片_调研与商业.md
+        │   ├── 切片_商业发行与知识产权.md   # 按需切片，不是设计真源
         │   └── 切片_技术与引擎规范.md
         └── modules/
             └── workbench_r6_6/                # 空间与关卡视觉锚点按需模块
                 ├── game_room_workbench_universal_r6_6.html
                 └── workbench_r6_6_universal_ai_manual.md
 ```
+
+`切片_商业发行与知识产权.md` 是按需切片，不是设计真源。只有出现新来源、用途变化、外部提交、合同承诺、争议或授权到期时，才打开其中对应段落。没有这些触发的常规内部设计不整段加载。
 
 ### 快速开始
 
@@ -70,7 +73,7 @@ game-multi-ai-workflow-kit/
 
 **手工复制。**
 
-1. 在独立临时目录复制 `templates/` 全部 25 个文件，包括 6 个零字节占位和 `THIRD_PARTY_NOTICES.md`。将 `README_TEMPLATE.md` 和 `.gitignore_TEMPLATE` 分别更名为 `README.md` 和 `.gitignore`。
+1. 在独立临时目录复制 `templates/` 全部 26 个文件，包括 6 个零字节占位和 `THIRD_PARTY_NOTICES.md`。将 `README_TEMPLATE.md` 和 `.gitignore_TEMPLATE` 分别更名为 `README.md` 和 `.gitignore`。
 2. 填写总则的 17 项配置。前缀可沿用 `项目`，也可选仅含汉字、ASCII 英文字母、数字、下划线或连字符的简称。同步替换文件名和所有 Markdown 引用，核 GFM 相对链接数量与每个目标。自定义 ID 前缀和铁律例外按孵化器的配置映射传播；模块开关同步到目录和切片，工程根未定时保留缓存注释。目标仓确定后，项目 README 与使用说明书须生成同一可点击的 Releases 链接。
 3. 目标仓绝对空时，主创先做一次最小基线提交，例如仅放占位 README。随后与已有默认分支的仓库相同，从实际默认分支切出任务分支。先对比同名文件，再放入核准的新增或合并内容。离线未见存量仓时，临时目录中的路径标“待比对”。
 4. 主创在任务分支 Commit、Push、开 PR，审阅后由主创合并。未改变的既有文件保留；已有历史文件只读。模板首次入库后，日常按项目说明书领包、交单。
@@ -87,7 +90,7 @@ game-multi-ai-workflow-kit/
 
 ### 开源许可与版权说明
 
-框架材料采用 [MIT 许可证](./LICENSE)，署名为 lamzhao0315 (烧肉)。复制或实质复用模板时，保留 [模板的第三方许可告知](./templates/THIRD_PARTY_NOTICES.md) 中完整的署名与许可文本。
+框架材料采用 [MIT 许可证](./LICENSE)，署名为 lamzhao0315。复制或实质复用模板时，保留 [模板的第三方许可告知](./templates/THIRD_PARTY_NOTICES.md) 中完整的署名与许可文本。
 
 游戏自身的设计、代码、美术、音频以及采购或合作制作的内容，分别依实际权属、合同与适用许可处理。团队只可对自己有权授权的部分另作许可声明。
 
@@ -110,7 +113,7 @@ When game development brings in multiple AIs at the same time (writing design do
 
 This kit provides a governance approach that is **ready to use out of the box, role-decoupled, and no-code-friendly**: **the Git cloud mainline is the sole distribution baseline, the Pull Request is the human creative lead's review gate, and fixed-filename slices plus stable logic IDs drive precise multi-AI collaboration.**
 
-### Kit directory overview (29 files in total)
+### Kit directory overview (30 files in total)
 
 ```text
 game-multi-ai-workflow-kit/
@@ -118,7 +121,7 @@ game-multi-ai-workflow-kit/
 ├── FRAMEWORK_GUIDE.md                         # Complete general methodology, the seven default iron rules, the configuration table, and the reference-mapping appendix (can be forwarded as a single file)
 ├── INCUBATOR_SKILL.md                         # Core: new-project skeleton incubator (initializes the target repository skeleton after five rounds of interviews)
 ├── LICENSE                                    # MIT open-source license
-└── templates/                                 # 100% desensitized blank repository skeleton for a new game (25 files in total)
+└── templates/                                 # 100% desensitized blank repository skeleton for a new game (26 files in total)
     ├── AGENTS.md                              # Automatic entry protocol for the coordinating repository-connected Agent
     ├── README_TEMPLATE.md                     # Front-page template for a new game repository
     ├── THIRD_PARTY_NOTICES.md                 # MIT license notice when a derivative project reuses this framework's templates
@@ -144,12 +147,15 @@ game-multi-ai-workflow-kit/
         │   ├── 切片_内容与关卡.md
         │   ├── 切片_美术与视觉.md
         │   ├── 切片_调研与商业.md
+        │   ├── 切片_商业发行与知识产权.md   # On-demand slice; not a design source of truth
         │   └── 切片_技术与引擎规范.md
         └── modules/
             └── workbench_r6_6/                # On-demand module for spatial and level visual anchors
                 ├── game_room_workbench_universal_r6_6.html
                 └── workbench_r6_6_universal_ai_manual.md
 ```
+
+`切片_商业发行与知识产权.md` is an on-demand slice, not a design source of truth. Open only the relevant part when there is a new source, a change of use, an external submission, a contractual commitment, a dispute, or a license expiry. Routine internal design without one of these triggers does not load the slice as a whole.
 
 ### Quick start
 
@@ -159,7 +165,7 @@ Read the [single-file methodology guide](./FRAMEWORK_GUIDE.md) first. It can be 
 
 **Copy by hand.**
 
-1. In a separate temporary directory, copy all 25 files under `templates/`, including the 6 zero-byte placeholders and `THIRD_PARTY_NOTICES.md`. Rename `README_TEMPLATE.md` and `.gitignore_TEMPLATE` to `README.md` and `.gitignore` respectively.
+1. In a separate temporary directory, copy all 26 files under `templates/`, including the 6 zero-byte placeholders and `THIRD_PARTY_NOTICES.md`. Rename `README_TEMPLATE.md` and `.gitignore_TEMPLATE` to `README.md` and `.gitignore` respectively.
 2. Fill in the 17 configuration items in the general rules. The prefix may keep using `项目`, or a short name may be chosen that contains only Chinese characters, ASCII English letters, digits, underscores, or hyphens. Replace filenames and all Markdown references in sync, and check the GFM relative-link count and each target. Custom ID prefixes and iron-rule exceptions propagate according to the incubator's configuration mapping; module switches are synced to the catalog and the slices; when the engineering root is unset, keep the cache comments. Once the target repository is determined, the project README and the usage manual must generate the same clickable Releases link.
 3. When the target repository is absolutely empty, the creative lead first makes one minimal baseline commit, for example placing only a placeholder README. Then, the same as for a repository that already has a default branch, cut a task branch from the actual default branch. Compare same-named files first, then place the approved new or merged content. When the pre-existing repository has not been seen offline, mark paths in the temporary directory as "pending comparison".
 4. The creative lead commits, pushes, and opens a PR on the task branch, and merges after review. Unchanged existing files are kept; files that already have history are read-only. After the templates are first checked into the repository, day-to-day work follows the project manual to receive packages and submit deliverables.
@@ -176,6 +182,6 @@ Read the [single-file methodology guide](./FRAMEWORK_GUIDE.md) first. It can be 
 
 ### Open-source license and copyright notice
 
-Framework materials are licensed under the [MIT License](./LICENSE). Copyright attribution: lamzhao0315 (烧肉). When copying or substantially reusing the templates, retain the complete attribution and license text in the [third-party notices](./templates/THIRD_PARTY_NOTICES.md).
+Framework materials are licensed under the [MIT License](./LICENSE). Copyright attribution: lamzhao0315. When copying or substantially reusing the templates, retain the complete attribution and license text in the [third-party notices](./templates/THIRD_PARTY_NOTICES.md).
 
 The game's own design, code, art, audio, and procured or collaborative content are handled according to actual ownership, contracts, and applicable licenses. A team may make a separate license statement only for the parts it has the right to license.
