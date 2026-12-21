@@ -21,7 +21,7 @@
 
 本套件提供一套**开箱即用、角色解耦、零代码友好**的治理方案：**以 Git 云端主线为唯一派发基线，以 Pull Request 为人类主创审稿门禁，以固定文件名切片＋稳定逻辑 ID 驱动多 AI 精准协同。**
 
-### 套件目录一览（共 30 个文件）
+### 套件目录一览（共 31 个文件）
 
 ```text
 game-multi-ai-workflow-kit/
@@ -29,6 +29,7 @@ game-multi-ai-workflow-kit/
 ├── FRAMEWORK_GUIDE.md                         # 完整通用方法论、七大默认铁律、配置表与参考映射附录（可单文件转发）
 ├── INCUBATOR_SKILL.md                         # 核心：新项目骨架孵化器（五轮访谈后初始化目标仓骨架）
 ├── LICENSE                                    # MIT 开源许可证
+├── .gitattributes                             # 文本文件自动检测，并统一换行
 └── templates/                                 # 100% 脱敏的新游戏空白仓库骨架（共 26 个文件）
     ├── AGENTS.md                              # 统筹连库 Agent 自动入口协议
     ├── README_TEMPLATE.md                     # 新游戏仓库门面模板
@@ -58,9 +59,9 @@ game-multi-ai-workflow-kit/
         │   ├── 切片_商业发行与知识产权.md   # 按需切片，不是设计真源
         │   └── 切片_技术与引擎规范.md
         └── modules/
-            └── workbench_r6_6/                # 空间与关卡视觉锚点按需模块
-                ├── game_room_workbench_universal_r6_6.html
-                └── workbench_r6_6_universal_ai_manual.md
+            └── workbench_r7_1_2/              # 空间与关卡视觉锚点按需模块
+                ├── game_room_workbench_universal_r7_1_2.html
+                └── workbench_r7_1_2_universal_ai_manual.md
 ```
 
 `切片_商业发行与知识产权.md` 是按需切片，不是设计真源。只有出现新来源、用途变化、外部提交、合同承诺、争议或授权到期时，才打开其中对应段落。没有这些触发的常规内部设计不整段加载。
@@ -113,7 +114,7 @@ When game development brings in multiple AIs at the same time (writing design do
 
 This kit provides a governance approach that is **ready to use out of the box, role-decoupled, and no-code-friendly**: **the Git cloud mainline is the sole distribution baseline, the Pull Request is the human creative lead's review gate, and fixed-filename slices plus stable logic IDs drive precise multi-AI collaboration.**
 
-### Kit directory overview (30 files in total)
+### Kit directory overview (31 files in total)
 
 ```text
 game-multi-ai-workflow-kit/
@@ -121,6 +122,7 @@ game-multi-ai-workflow-kit/
 ├── FRAMEWORK_GUIDE.md                         # Complete general methodology, the seven default iron rules, the configuration table, and the reference-mapping appendix (can be forwarded as a single file)
 ├── INCUBATOR_SKILL.md                         # Core: new-project skeleton incubator (initializes the target repository skeleton after five rounds of interviews)
 ├── LICENSE                                    # MIT open-source license
+├── .gitattributes                             # Auto-detect text files and normalize line endings
 └── templates/                                 # 100% desensitized blank repository skeleton for a new game (26 files in total)
     ├── AGENTS.md                              # Automatic entry protocol for the coordinating repository-connected Agent
     ├── README_TEMPLATE.md                     # Front-page template for a new game repository
@@ -150,9 +152,9 @@ game-multi-ai-workflow-kit/
         │   ├── 切片_商业发行与知识产权.md   # On-demand slice; not a design source of truth
         │   └── 切片_技术与引擎规范.md
         └── modules/
-            └── workbench_r6_6/                # On-demand module for spatial and level visual anchors
-                ├── game_room_workbench_universal_r6_6.html
-                └── workbench_r6_6_universal_ai_manual.md
+            └── workbench_r7_1_2/              # On-demand module for spatial and level visual anchors
+                ├── game_room_workbench_universal_r7_1_2.html
+                └── workbench_r7_1_2_universal_ai_manual.md
 ```
 
 `切片_商业发行与知识产权.md` is an on-demand slice, not a design source of truth. Open only the relevant part when there is a new source, a change of use, an external submission, a contractual commitment, a dispute, or a license expiry. Routine internal design without one of these triggers does not load the slice as a whole.
