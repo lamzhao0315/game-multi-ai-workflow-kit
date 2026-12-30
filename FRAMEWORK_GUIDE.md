@@ -63,7 +63,7 @@
 <GameRepo>/
 ├── AGENTS.md                 # 统筹 Agent 自动入口协议（受控治理文件）
 ├── README.md                 # 仓库极简门面（项目简介 + Releases 实链与说明书直达入口）
-├── THIRD_PARTY_NOTICES.md    # 复用本框架模板时保留的 MIT 许可声明（游戏内容依各自权属与许可处理）
+├── THIRD_PARTY_NOTICES.md    # 复用本框架模板时保留的 MITNC-1.0 许可声明（游戏内容依各自权属与许可处理）
 ├── .gitignore                # 通用临时文件排除规则（引擎缓存与 DCC 自动备份段按需锚定启用）
 ├── archive/                  # 【区 1：历史归档区】已有文件 100% 绝对只读
 │   └── README.md             # 首次初始化空历史区时建立，后续只读

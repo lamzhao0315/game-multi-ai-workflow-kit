@@ -1,6 +1,6 @@
 # Game Multi-AI Workflow Kit（游戏研发多 AI 协作与 Git 版本治理开源套件）
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-yellow.svg)](./LICENSE)
 
 **[简体中文](#简体中文) | [English](#english)**
 
@@ -28,12 +28,12 @@ game-multi-ai-workflow-kit/
 ├── README.md                                  # 本文件：开源仓库入口与快速开始
 ├── FRAMEWORK_GUIDE.md                         # 完整通用方法论、七大默认铁律、配置表与参考映射附录（可单文件转发）
 ├── INCUBATOR_SKILL.md                         # 核心：新项目骨架孵化器（五轮访谈后初始化目标仓骨架）
-├── LICENSE                                    # MIT 开源许可证
+├── LICENSE                                    # MITNC-1.0（MIT + NO CLAUDE）许可证
 ├── .gitattributes                             # 文本文件自动检测，并统一换行
 └── templates/                                 # 100% 脱敏的新游戏空白仓库骨架（共 27 个文件）
     ├── AGENTS.md                              # 统筹连库 Agent 自动入口协议
     ├── README_TEMPLATE.md                     # 新游戏仓库门面模板
-    ├── THIRD_PARTY_NOTICES.md                 # 派生项目复用本框架模板时的 MIT 许可声明
+    ├── THIRD_PARTY_NOTICES.md                 # 派生项目复用本框架模板时的 MITNC-1.0 许可声明
     ├── .gitignore_TEMPLATE                    # 游戏研发通用忽略规则模板（引擎缓存段按需锚定启用）
     ├── archive/README.md                      # 历史归档区说明（已有文件 100% 只读）
     ├── inbox_raw/收件说明.md                   # 独立原件留底区说明（日常只增不删＋误传处置出口）
@@ -92,9 +92,9 @@ game-multi-ai-workflow-kit/
 6. **去 Word 铁律**：日常仅维护 `.md` 与必要项目资产，不自动生成或维护 `.docx`，仅主创明确要求对外阅读时单次导出。
 7. **结构变动刷新说明书与精确标签发版**：说明书与 README 统一指向仓库 Releases 入口页，不手写硬编码版本号；发版从已审核确切 Commit 打标签；工程接入由独立授权开关驱动，阶段名称不代表授权。
 
-### 开源许可与版权说明
+### 许可与版权说明
 
-框架材料采用 [MIT 许可证](./LICENSE)，署名为 lamzhao0315。复制或实质复用模板时，保留 [模板的第三方许可告知](./templates/THIRD_PARTY_NOTICES.md) 中完整的署名与许可文本。
+框架材料采用 [MITNC-1.0（MIT + NO CLAUDE）](./LICENSE)。该许可为 Source-Available：排除 Anthropic PBC 及 Claude 相关产品与管线，其他所有人仍可免费商用与修改。署名为 lamzhao0315。复制或实质复用模板时，保留 [模板的第三方许可告知](./templates/THIRD_PARTY_NOTICES.md) 中完整的署名与许可文本。
 
 游戏自身的设计、代码、美术、音频以及采购或合作制作的内容，分别依实际权属、合同与适用许可处理。团队只可对自己有权授权的部分另作许可声明。
 
@@ -124,12 +124,12 @@ game-multi-ai-workflow-kit/
 ├── README.md                                  # This file: open-source repository entry and quick start
 ├── FRAMEWORK_GUIDE.md                         # Complete general methodology, the seven default iron rules, the configuration table, and the reference-mapping appendix (can be forwarded as a single file)
 ├── INCUBATOR_SKILL.md                         # Core: new-project skeleton incubator (initializes the target repository skeleton after five rounds of interviews)
-├── LICENSE                                    # MIT open-source license
+├── LICENSE                                    # MITNC-1.0 (MIT + NO CLAUDE) license
 ├── .gitattributes                             # Auto-detect text files and normalize line endings
 └── templates/                                 # 100% desensitized blank repository skeleton for a new game (27 files in total)
     ├── AGENTS.md                              # Automatic entry protocol for the coordinating repository-connected Agent
     ├── README_TEMPLATE.md                     # Front-page template for a new game repository
-    ├── THIRD_PARTY_NOTICES.md                 # MIT license notice when a derivative project reuses this framework's templates
+    ├── THIRD_PARTY_NOTICES.md                 # MITNC-1.0 license notice when a derivative project reuses this framework's templates
     ├── .gitignore_TEMPLATE                    # General ignore-rule template for game development (engine-cache sections are anchored and enabled as needed)
     ├── archive/README.md                      # Notes for the historical archive area (existing files are 100% read-only)
     ├── inbox_raw/收件说明.md                   # Notes for the independent original-retention area (append-only in daily use + an outlet for handling mistaken uploads)
@@ -188,8 +188,8 @@ Read the [single-file methodology guide](./FRAMEWORK_GUIDE.md) first. It can be 
 6. **No-Word iron rule**: In daily work, maintain only `.md` and necessary project assets; do not automatically generate or maintain `.docx`; export a single time only when the creative lead explicitly requests it for external reading.
 7. **Refresh the manual on structural changes, and release with exact tags**: The manual and the README both point to the repository Releases entry page, and do not hand-write a hardcoded version number; a release is tagged from an exact Commit that has already been reviewed; engineering integration is driven by an independent authorization switch, and a stage name does not represent authorization.
 
-### Open-source license and copyright notice
+### License and copyright notice
 
-Framework materials are licensed under the [MIT License](./LICENSE). Copyright attribution: lamzhao0315. When copying or substantially reusing the templates, retain the complete attribution and license text in the [third-party notices](./templates/THIRD_PARTY_NOTICES.md).
+Framework materials are licensed under [MITNC-1.0 (MIT + NO CLAUDE)](./LICENSE), a Source-Available license that excludes Anthropic PBC and Claude-related products and pipelines; everyone else may still use, modify, and commercialize the materials free of charge. Copyright attribution: lamzhao0315. When copying or substantially reusing the templates, retain the complete attribution and license text in the [third-party notices](./templates/THIRD_PARTY_NOTICES.md).
 
 The game's own design, code, art, audio, and procured or collaborative content are handled according to actual ownership, contracts, and applicable licenses. A team may make a separate license statement only for the parts it has the right to license.
