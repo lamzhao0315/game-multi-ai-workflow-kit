@@ -1,4 +1,4 @@
-# Game Multi-AI Workflow Kit（游戏研发多 AI 协作与 Git 版本治理开源套件）
+# Game Multi-AI Workflow Kit（游戏研发多 AI 协作与 Git 版本治理套件）
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-yellow.svg)](./LICENSE)
 
@@ -7,10 +7,9 @@
 ## 简体中文
 
 > **版本**：v1.2-rc.3  
-> **定位**：面向独立游戏开发者、零代码游戏主创与中小研发团队的多 AI 协作与 Git 版本治理开源框架。  
-> **适用阶段**：立项调研、玩法原型、世界观与关卡内容量产、美术与视听管线、后期引擎工程，以及中后期竞品研究、玩家试玩调研与商业宣发上线。
+> **定位**：面向独立游戏开发者、零代码游戏主创与中小研发团队的多 AI 协作与 Git 版本治理框架。框架材料按源码公开（source-available）许可提供，不是标准开源（standard open-source）。> **适用阶段**：立项调研、玩法原型、世界观与关卡内容量产、美术与视听管线、后期引擎工程，以及中后期竞品研究、玩家试玩调研与商业宣发上线。
 
-### 为什么做这套开源套件？
+### 为什么做这套工作流套件？
 
 游戏研发同时引入多个 AI（写策划、画概念图、做竞品拆解、写代码）时，经过多轮迭代最容易失控的往往不是模型智力，而是**缺乏治理结构**：
 
@@ -21,12 +20,14 @@
 
 本套件提供一套**开箱即用、角色解耦、零代码友好**的治理方案：**以 Git 云端主线为唯一派发基线，以 Pull Request 为人类主创审稿门禁，以固定文件名切片＋稳定逻辑 ID 驱动多 AI 精准协同。**
 
-### 套件目录一览（共 32 个文件）
+### 套件目录一览（共 34 个文件）
 
 ```text
 game-multi-ai-workflow-kit/
-├── README.md                                  # 本文件：开源仓库入口与快速开始
+├── README.md                                  # 本文件：仓库入口与快速开始
 ├── FRAMEWORK_GUIDE.md                         # 完整通用方法论、七大默认铁律、配置表与参考映射附录（可单文件转发）
+├── FRAMEWORK_GUIDE.en.md                      # 英文使用说明：方法论、交接分界、可选对外交接与虚构演示
+├── REVIEW_CHECKLIST.en.md                     # 英文复核清单，对应中文交叉校验清单
 ├── INCUBATOR_SKILL.md                         # 核心：新项目骨架孵化器（五轮访谈后初始化目标仓骨架）
 ├── LICENSE                                    # MITNC-1.0（MIT + NO CLAUDE）许可证
 ├── .gitattributes                             # 文本文件自动检测，并统一换行
@@ -71,7 +72,7 @@ game-multi-ai-workflow-kit/
 
 ### 快速开始
 
-先读 [单文件方法指南](./FRAMEWORK_GUIDE.md)。它可以单独转发。需要为新游戏生成工作层时，再选一种方式。
+先读 [单文件方法指南](./FRAMEWORK_GUIDE.md)。它可以单独转发。英文读者可同时打开 [英文使用说明](./FRAMEWORK_GUIDE.en.md) 与 [英文复核清单](./REVIEW_CHECKLIST.en.md)。需要为新游戏生成工作层时，再选一种方式。
 
 **由 AI 孵化。** 向 AI 明确提出“初始化目标仓骨架”，提供同版指南、[孵化器](./INCUBATOR_SKILL.md) 和完整 `templates/`。纯网页端可直接上传指南和配套的全量 Markdown 合集，或提供完整解压目录。仅做评审时注明“只读质检”。缺指南、缺模板或版本不合，最多完成访谈与配置表，等待补齐。目标远端仓由主创创建。目标、身份及写权已核实且四项服务端实测全通过时，经本次确认后在任务分支提 PR；其余情况只离线交付候选文件。尚无目标仓也可先领取离线文件。
 
@@ -81,6 +82,8 @@ game-multi-ai-workflow-kit/
 2. 填写总则的 17 项配置。前缀可沿用 `项目`，也可选仅含汉字、ASCII 英文字母、数字、下划线或连字符的简称。同步替换文件名和所有 Markdown 引用，核 GFM 相对链接数量与每个目标。自定义 ID 前缀和铁律例外按孵化器的配置映射传播；模块开关同步到目录和切片，工程根未定时保留缓存注释。目标仓确定后，项目 README 与使用说明书须生成同一可点击的 Releases 链接。
 3. 目标仓绝对空时，主创先做一次最小基线提交，例如仅放占位 README。随后与已有默认分支的仓库相同，从实际默认分支切出任务分支。先对比同名文件，再放入核准的新增或合并内容。离线未见存量仓时，临时目录中的路径标“待比对”。
 4. 主创在任务分支 Commit、Push、开 PR，审阅后由主创合并。未改变的既有文件保留；已有历史文件只读。模板首次入库后，日常按项目说明书领包、交单。
+
+删除调研与商业切片中的可选对外材料交接示例后，上述 27 个研发模板文件仍可完整初始化。未经授权时只离线运作：不建库、不生成真实业务数据、不发版。
 
 ### 七大默认铁律速览
 
@@ -92,21 +95,28 @@ game-multi-ai-workflow-kit/
 6. **去 Word 铁律**：日常仅维护 `.md` 与必要项目资产，不自动生成或维护 `.docx`，仅主创明确要求对外阅读时单次导出。
 7. **结构变动刷新说明书与精确标签发版**：说明书与 README 统一指向仓库 Releases 入口页，不手写硬编码版本号；发版从已审核确切 Commit 打标签；工程接入由独立授权开关驱动，阶段名称不代表授权。
 
+### 交接分界、可选对外材料与虚构演示
+
+协作时把三件事分开：**传递材料**、**经核实的主创指令**、**执行写操作**。沿用模式 A / 模式 B 与四项服务端检查。任何转交都不能绕过已有限制。模式 B 仅做离线交付。角色可替换，不绑定特定 AI 模型或平台。
+
+调研与商业切片提供可选的对外材料交接示例，字段仅含构建代号、可核事实、验证条件、素材编号、权利状态、许可用途与期限、依赖的上游版本。权利检查仍由商业发行与知识产权切片负责；下游宣传或发布工具只治理具体交付，不新增设计效力层级。日后若另有独立宣传套件，双方仅作可选双向指引，不形成强依赖，本页不放置尚未上线套件的链接。
+
+虚构演示统一使用「植物拼图游戏（Plant Puzzle Game）」：试玩包按键已验证、但宣传音乐仅有内部使用许可时，可以讨论无声预告，不能直接发布带音乐成片；仅项目渠道的英语字幕变更，不自动作废其他仍有合法依据的语种或渠道版本。
+
 ### 许可与版权说明
 
-框架材料采用 [MITNC-1.0（MIT + NO CLAUDE）](./LICENSE)。该许可为 Source-Available：排除 Anthropic PBC 及 Claude 相关产品与管线，其他所有人仍可免费商用与修改。署名为 lamzhao0315。复制或实质复用模板时，保留 [模板的第三方许可告知](./templates/THIRD_PARTY_NOTICES.md) 中完整的署名与许可文本。
+框架材料采用 [MITNC-1.0（MIT + NO CLAUDE）](./LICENSE)。请区分两件事：**源码公开（source-available）** 指按该许可公开源码与文档，同时保留明确排除条款；**标准开源（standard open-source）** 通常指符合通用开源定义、不对特定主体作额外排除的许可。本套件属于前者，不是后者。该许可排除 Anthropic PBC 及 Claude 相关产品与管线，其他所有人仍可免费商用与修改。署名为 lamzhao0315。复制或实质复用模板时，保留 [模板的第三方许可告知](./templates/THIRD_PARTY_NOTICES.md) 中完整的署名与许可文本。
 
 游戏自身的设计、代码、美术、音频以及采购或合作制作的内容，分别依实际权属、合同与适用许可处理。团队只可对自己有权授权的部分另作许可声明。
 
 ## English
 
-**Game Multi-AI Workflow Kit (Open-Source Kit for Multi-AI Collaboration and Git Version Governance in Game Development)**
+**Game Multi-AI Workflow Kit (Kit for Multi-AI Collaboration and Git Version Governance in Game Development)**
 
 > **Version**: v1.2-rc.3  
-> **Positioning**: An open-source framework for multi-AI collaboration and Git version governance, for indie game developers, no-code game creative leads, and small and medium-sized development teams.  
-> **Applicable stages**: Project-initiation research, gameplay prototypes, mass production of worldview and level content, art and audiovisual pipelines, later-stage engine engineering, and, in the middle and later stages, competitor research, player playtest research, and commercial publicity and launch.
+> **Positioning**: A framework for multi-AI collaboration and Git version governance, for indie game developers, no-code game creative leads, and small and medium-sized development teams. Framework materials are offered under a source-available license, not a standard open-source license.> **Applicable stages**: Project-initiation research, gameplay prototypes, mass production of worldview and level content, art and audiovisual pipelines, later-stage engine engineering, and, in the middle and later stages, competitor research, player playtest research, and commercial publicity and launch.
 
-### Why build this open-source kit?
+### Why build this kit?
 
 When game development brings in multiple AIs at the same time (writing design docs, drawing concept art, breaking down competitors, and writing code), what most easily gets out of control over multiple rounds of iteration is often not model intelligence, but **the lack of a governance structure**:
 
@@ -117,12 +127,14 @@ When game development brings in multiple AIs at the same time (writing design do
 
 This kit provides a governance approach that is **ready to use out of the box, role-decoupled, and no-code-friendly**: **the Git cloud mainline is the sole distribution baseline, the Pull Request is the human creative lead's review gate, and fixed-filename slices plus stable logic IDs drive precise multi-AI collaboration.**
 
-### Kit directory overview (32 files in total)
+### Kit directory overview (34 files in total)
 
 ```text
 game-multi-ai-workflow-kit/
-├── README.md                                  # This file: open-source repository entry and quick start
+├── README.md                                  # This file: repository entry and quick start
 ├── FRAMEWORK_GUIDE.md                         # Complete general methodology, the seven default iron rules, the configuration table, and the reference-mapping appendix (can be forwarded as a single file)
+├── FRAMEWORK_GUIDE.en.md                      # English usage guide: method, handoff split, optional outbound handoff, and the fictional demo
+├── REVIEW_CHECKLIST.en.md                     # English review checklist matching the Chinese cross-check list
 ├── INCUBATOR_SKILL.md                         # Core: new-project skeleton incubator (initializes the target repository skeleton after five rounds of interviews)
 ├── LICENSE                                    # MITNC-1.0 (MIT + NO CLAUDE) license
 ├── .gitattributes                             # Auto-detect text files and normalize line endings
@@ -167,7 +179,7 @@ game-multi-ai-workflow-kit/
 
 ### Quick start
 
-Read the [single-file methodology guide](./FRAMEWORK_GUIDE.md) first. It can be forwarded on its own. When a working layer needs to be generated for a new game, then choose one method.
+Read the [single-file methodology guide](./FRAMEWORK_GUIDE.md) first. It can be forwarded on its own. English readers can also open the [English usage guide](./FRAMEWORK_GUIDE.en.md) and the [English review checklist](./REVIEW_CHECKLIST.en.md). When a working layer needs to be generated for a new game, then choose one method.
 
 **Incubate with AI.** Explicitly ask the AI to "initialize the target repository skeleton", and provide the same-version guide, the [incubator](./INCUBATOR_SKILL.md), and the complete `templates/`. A pure web client can directly upload the guide and the accompanying full Markdown collection, or provide the complete unzipped directory. When only reviewing, note "read-only quality check". If the guide is missing, the templates are missing, or the version does not match, complete at most the interview and the configuration table, and wait for the gaps to be filled. The target remote repository is created by the creative lead. When the target, identity, and write permission have been verified and all four server-side live tests have passed, open a PR on the task branch after this confirmation; in every other case, deliver only candidate files offline. If no target repository exists yet, the offline files can still be received first.
 
@@ -177,6 +189,8 @@ Read the [single-file methodology guide](./FRAMEWORK_GUIDE.md) first. It can be 
 2. Fill in the 17 configuration items in the general rules. The prefix may keep using `项目`, or a short name may be chosen that contains only Chinese characters, ASCII English letters, digits, underscores, or hyphens. Replace filenames and all Markdown references in sync, and check the GFM relative-link count and each target. Custom ID prefixes and iron-rule exceptions propagate according to the incubator's configuration mapping; module switches are synced to the catalog and the slices; when the engineering root is unset, keep the cache comments. Once the target repository is determined, the project README and the usage manual must generate the same clickable Releases link.
 3. When the target repository is absolutely empty, the creative lead first makes one minimal baseline commit, for example placing only a placeholder README. Then, the same as for a repository that already has a default branch, cut a task branch from the actual default branch. Compare same-named files first, then place the approved new or merged content. When the pre-existing repository has not been seen offline, mark paths in the temporary directory as "pending comparison".
 4. The creative lead commits, pushes, and opens a PR on the task branch, and merges after review. Unchanged existing files are kept; files that already have history are read-only. After the templates are first checked into the repository, day-to-day work follows the project manual to receive packages and submit deliverables.
+
+After the optional outbound-handoff example in the research-and-business slice is deleted, the same 27 research-and-development template files still initialize completely. Without authorization, work stays offline: do not create a repository, do not generate real business data, and do not publish a release.
 
 ### Seven default iron rules at a glance
 
@@ -188,8 +202,16 @@ Read the [single-file methodology guide](./FRAMEWORK_GUIDE.md) first. It can be 
 6. **No-Word iron rule**: In daily work, maintain only `.md` and necessary project assets; do not automatically generate or maintain `.docx`; export a single time only when the creative lead explicitly requests it for external reading.
 7. **Refresh the manual on structural changes, and release with exact tags**: The manual and the README both point to the repository Releases entry page, and do not hand-write a hardcoded version number; a release is tagged from an exact Commit that has already been reviewed; engineering integration is driven by an independent authorization switch, and a stage name does not represent authorization.
 
+### Handoff split, optional outbound materials, and the fictional demo
+
+Keep three actions separate: **passing materials**, **a verified creative-lead instruction**, and **executing a write operation**. Reuse Mode A / Mode B and the four server-side checks. No relay may bypass existing limits. Mode B is offline delivery only. Roles are replaceable and are not bound to a named AI model or platform.
+
+The research-and-business slice includes an optional outbound-handoff example. Fields are limited to build code, verifiable facts, verification conditions, asset IDs, rights status, licensed uses and term, and dependent upstream version. Rights checks stay in the commercial-release and intellectual-property slice. Downstream publicity or release tools govern the specific delivery only and do not add a design-authority level. If a separate publicity kit appears later, the two kits may offer optional two-way pointers only and do not form a hard dependency. This page does not link to a kit that is not yet published.
+
+The fictional demo is the Plant Puzzle Game. When playtest controls are verified but trailer music is licensed for internal use only, a silent trailer may be discussed and a finished video with that music may not be published. An English subtitle change on the project channel only does not automatically void other language or channel versions that still have a lawful basis.
+
 ### License and copyright notice
 
-Framework materials are licensed under [MITNC-1.0 (MIT + NO CLAUDE)](./LICENSE), a Source-Available license that excludes Anthropic PBC and Claude-related products and pipelines; everyone else may still use, modify, and commercialize the materials free of charge. Copyright attribution: lamzhao0315. When copying or substantially reusing the templates, retain the complete attribution and license text in the [third-party notices](./templates/THIRD_PARTY_NOTICES.md).
+Framework materials are licensed under [MITNC-1.0 (MIT + NO CLAUDE)](./LICENSE). Distinguish two terms: **source-available** means the source and documentation are published under this license while explicit exclusion clauses remain; **standard open-source** usually means a license that meets common open-source definitions and does not add extra exclusions against named parties. This kit is source-available, not standard open-source. The license excludes Anthropic PBC and Claude-related products and pipelines; everyone else may still use, modify, and commercialize the materials free of charge. Copyright attribution: lamzhao0315. When copying or substantially reusing the templates, retain the complete attribution and license text in the [third-party notices](./templates/THIRD_PARTY_NOTICES.md).
 
 The game's own design, code, art, audio, and procured or collaborative content are handled according to actual ownership, contracts, and applicable licenses. A team may make a separate license statement only for the parts it has the right to license.
