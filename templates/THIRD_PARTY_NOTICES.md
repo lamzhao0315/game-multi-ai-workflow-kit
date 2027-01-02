@@ -1,6 +1,6 @@
 # Third-Party Notices（第三方框架模板许可声明）
 
-本仓库中的工作流治理骨架与初始文档模板（包括 `AGENTS.md`、`.gitignore` 模板、`archive/README.md`、`inbox_raw/收件说明.md` 及 `skill/` 初始结构）衍生自 **Game Multi-AI Workflow Kit**，其原始框架模板材料适用以下 MITNC-1.0（MIT + NO CLAUDE，Source-Available，排除 Anthropic PBC 及 Claude 相关产品与管线，其他所有人仍可免费商用与修改）许可声明。
+本仓库中的工作流治理骨架与初始文档模板（包括 `AGENTS.md`、`.gitignore` 模板、`archive/README.md`、`inbox_raw/收件说明.md` 及 `skill/` 初始结构）衍生自 **Game Multi-AI Workflow Kit**，原始框架模板按 MITNC-1.0 公开源码。下方保留完整许可。复制与再分发条件见第 1 节，主体排除条款及独立用户的工具选择见第 2 节，特别是第 2(c) 节。
 
 > 本声明适用于从框架复制或修改的治理模板。游戏自身的设计、代码、图像、音频及引入的第三方材料，各自依实际权属、合同和适用许可处理。
 
