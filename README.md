@@ -7,7 +7,8 @@
 ## 简体中文
 
 > **版本**：v1.2-rc.3  
-> **定位**：面向独立游戏开发者、零代码游戏主创与中小研发团队的多 AI 协作与 Git 版本治理框架。框架材料按源码公开（source-available）许可提供，不是标准开源（standard open-source）。> **适用阶段**：立项调研、玩法原型、世界观与关卡内容量产、美术与视听管线、后期引擎工程，以及中后期竞品研究、玩家试玩调研与商业宣发上线。
+> **定位**：面向独立游戏开发者、零代码游戏主创与中小研发团队的多 AI 协作与 Git 版本治理框架。本套件按 MITNC-1.0 公开源码和文档。\
+> **适用阶段**：立项调研、玩法原型、世界观与关卡内容量产、美术与视听管线、后期引擎工程，以及中后期竞品研究、玩家试玩调研与商业宣发上线。
 
 ### 为什么做这套工作流套件？
 
@@ -25,7 +26,7 @@
 ```text
 game-multi-ai-workflow-kit/
 ├── README.md                                  # 本文件：仓库入口与快速开始
-├── FRAMEWORK_GUIDE.md                         # 完整通用方法论、七大默认铁律、配置表与参考映射附录（可单文件转发）
+├── FRAMEWORK_GUIDE.md                         # 完整通用方法论、七大默认铁律、配置表与参考映射附录（转发副本时建议附同版 LICENSE）
 ├── FRAMEWORK_GUIDE.en.md                      # 英文使用说明：方法论、交接分界、可选对外交接与虚构演示
 ├── REVIEW_CHECKLIST.en.md                     # 英文复核清单，对应中文交叉校验清单
 ├── INCUBATOR_SKILL.md                         # 核心：新项目骨架孵化器（五轮访谈后初始化目标仓骨架）
@@ -72,7 +73,7 @@ game-multi-ai-workflow-kit/
 
 ### 快速开始
 
-先读 [单文件方法指南](./FRAMEWORK_GUIDE.md)。它可以单独转发。英文读者可同时打开 [英文使用说明](./FRAMEWORK_GUIDE.en.md) 与 [英文复核清单](./REVIEW_CHECKLIST.en.md)。需要为新游戏生成工作层时，再选一种方式。
+先读 [单文件方法指南](./FRAMEWORK_GUIDE.md)。可直接分享指南链接。转发文件副本时，建议随附同版 [LICENSE](./LICENSE)。英文读者可同时打开 [英文使用说明](./FRAMEWORK_GUIDE.en.md) 与 [英文复核清单](./REVIEW_CHECKLIST.en.md)。需要为新游戏生成工作层时，再选一种方式。
 
 **由 AI 孵化。** 向 AI 明确提出“初始化目标仓骨架”，提供同版指南、[孵化器](./INCUBATOR_SKILL.md) 和完整 `templates/`。纯网页端可直接上传指南和配套的全量 Markdown 合集，或提供完整解压目录。仅做评审时注明“只读质检”。缺指南、缺模板或版本不合，最多完成访谈与配置表，等待补齐。目标远端仓由主创创建。目标、身份及写权已核实且四项服务端实测全通过时，经本次确认后在任务分支提 PR；其余情况只离线交付候选文件。尚无目标仓也可先领取离线文件。
 
@@ -105,16 +106,29 @@ game-multi-ai-workflow-kit/
 
 ### 许可与版权说明
 
-框架材料采用 [MITNC-1.0（MIT + NO CLAUDE）](./LICENSE)。请区分两件事：**源码公开（source-available）** 指按该许可公开源码与文档，同时保留明确排除条款；**标准开源（standard open-source）** 通常指符合通用开源定义、不对特定主体作额外排除的许可。本套件属于前者，不是后者。该许可排除 Anthropic PBC 及 Claude 相关产品与管线，其他所有人仍可免费商用与修改。署名为 lamzhao0315。复制或实质复用模板时，保留 [模板的第三方许可告知](./templates/THIRD_PARTY_NOTICES.md) 中完整的署名与许可文本。
+本版按 [MITNC-1.0（MIT + NO CLAUDE）](./LICENSE) 公开源码和文档。符合许可条件的使用者可以免费使用、修改和商用。第 2 节规定了对 Anthropic、其关联方及其他指定主体的排除范围。
+
+第 2(c) 节禁止向被排除方再许可、转让、出售或明知而提供本作品及其衍生作品、数据集或权重。仅在公开仓库或网站托管或发布本作品本身不违反该款。独立第三方被许可人为自身与 Anthropic 无关的目的使用本作品时，可以自行选择工具或服务。这不授予 Anthropic 或其关联方留存、训练、评估、蒸馏或以其他方式使用本作品的权利。
+
+本作品的所有副本或实质部分均须按第 1 节随附原版权声明、授权声明和第 2 节全文。再分发、再许可及衍生作品仍须遵守第 2 节。为方便保留上述内容，建议随副本附上同版完整 LICENSE。另有许可的第三方材料依各自条款处理。具体条件以许可原文为准。
+
+Copyright (c) 2026 lamzhao0315 (烧肉)
+
+复用模板时，请保留[模板许可告知](./templates/THIRD_PARTY_NOTICES.md)中的完整声明。
 
 游戏自身的设计、代码、美术、音频以及采购或合作制作的内容，分别依实际权属、合同与适用许可处理。团队只可对自己有权授权的部分另作许可声明。
+
+### 编写与审阅
+
+主创确定协作方法并审核套件。多种 AI 工具参与了指南、模板和检查清单的起草、修订、翻译与整理。Grok 协助组织部分文档的起草和修订，并参与编辑与发布准备。部分初稿由其调度的云端助手撰写。内嵌工作台的早期设计与开发使用了 Gemini，后续迭代使用了 ChatGPT 和 Codex。
 
 ## English
 
 **Game Multi-AI Workflow Kit (Kit for Multi-AI Collaboration and Git Version Governance in Game Development)**
 
 > **Version**: v1.2-rc.3  
-> **Positioning**: A framework for multi-AI collaboration and Git version governance, for indie game developers, no-code game creative leads, and small and medium-sized development teams. Framework materials are offered under a source-available license, not a standard open-source license.> **Applicable stages**: Project-initiation research, gameplay prototypes, mass production of worldview and level content, art and audiovisual pipelines, later-stage engine engineering, and, in the middle and later stages, competitor research, player playtest research, and commercial publicity and launch.
+> **Positioning**: A framework for multi-AI collaboration and Git version governance, for indie game developers, no-code game creative leads, and small and medium-sized development teams. The kit is source-available under MITNC-1.0.\
+> **Applicable stages**: Project-initiation research, gameplay prototypes, mass production of worldview and level content, art and audiovisual pipelines, later-stage engine engineering, and, in the middle and later stages, competitor research, player playtest research, and commercial publicity and launch.
 
 ### Why build this kit?
 
@@ -132,7 +146,7 @@ This kit provides a governance approach that is **ready to use out of the box, r
 ```text
 game-multi-ai-workflow-kit/
 ├── README.md                                  # This file: repository entry and quick start
-├── FRAMEWORK_GUIDE.md                         # Complete general methodology, the seven default iron rules, the configuration table, and the reference-mapping appendix (can be forwarded as a single file)
+├── FRAMEWORK_GUIDE.md                         # Complete general methodology, the seven default iron rules, the configuration table, and the reference-mapping appendix (we recommend including the matching LICENSE with copies)
 ├── FRAMEWORK_GUIDE.en.md                      # English usage guide: method, handoff split, optional outbound handoff, and the fictional demo
 ├── REVIEW_CHECKLIST.en.md                     # English review checklist matching the Chinese cross-check list
 ├── INCUBATOR_SKILL.md                         # Core: new-project skeleton incubator (initializes the target repository skeleton after five rounds of interviews)
@@ -179,7 +193,7 @@ game-multi-ai-workflow-kit/
 
 ### Quick start
 
-Read the [single-file methodology guide](./FRAMEWORK_GUIDE.md) first. It can be forwarded on its own. English readers can also open the [English usage guide](./FRAMEWORK_GUIDE.en.md) and the [English review checklist](./REVIEW_CHECKLIST.en.md). When a working layer needs to be generated for a new game, then choose one method.
+Read the [single-file methodology guide](./FRAMEWORK_GUIDE.md) first. Share the guide link directly. When sending a file copy, we recommend including the matching [LICENSE](./LICENSE). English readers can also open the [English usage guide](./FRAMEWORK_GUIDE.en.md) and the [English review checklist](./REVIEW_CHECKLIST.en.md). When a working layer needs to be generated for a new game, then choose one method.
 
 **Incubate with AI.** Explicitly ask the AI to "initialize the target repository skeleton", and provide the same-version guide, the [incubator](./INCUBATOR_SKILL.md), and the complete `templates/`. A pure web client can directly upload the guide and the accompanying full Markdown collection, or provide the complete unzipped directory. When only reviewing, note "read-only quality check". If the guide is missing, the templates are missing, or the version does not match, complete at most the interview and the configuration table, and wait for the gaps to be filled. The target remote repository is created by the creative lead. When the target, identity, and write permission have been verified and all four server-side live tests have passed, open a PR on the task branch after this confirmation; in every other case, deliver only candidate files offline. If no target repository exists yet, the offline files can still be received first.
 
@@ -212,6 +226,18 @@ The fictional demo is the Plant Puzzle Game. When playtest controls are verified
 
 ### License and copyright notice
 
-Framework materials are licensed under [MITNC-1.0 (MIT + NO CLAUDE)](./LICENSE). Distinguish two terms: **source-available** means the source and documentation are published under this license while explicit exclusion clauses remain; **standard open-source** usually means a license that meets common open-source definitions and does not add extra exclusions against named parties. This kit is source-available, not standard open-source. The license excludes Anthropic PBC and Claude-related products and pipelines; everyone else may still use, modify, and commercialize the materials free of charge. Copyright attribution: lamzhao0315. When copying or substantially reusing the templates, retain the complete attribution and license text in the [third-party notices](./templates/THIRD_PARTY_NOTICES.md).
+This version makes the source and documentation available under [MITNC-1.0 (MIT + NO CLAUDE)](./LICENSE). Eligible users may use, modify and commercialize the materials free of charge subject to the license. Section 2 defines the exclusions for Anthropic, its affiliates and other specified parties.
+
+Under Section 2(c), licensees may not sublicense, transfer, sell or knowingly provide the work or any derivative work, dataset or weights derived from it to an excluded party. Merely hosting or publishing the work in a public repository or on a website does not breach that provision. Independent third-party licensees may use their chosen tools or services for their own non-Anthropic purposes. This grants Anthropic and its affiliates no rights to retain, train on, evaluate, distill or otherwise use the work.
+
+Under Section 1, all copies or substantial portions of the work must include the copyright notice, permission notice and full text of Section 2. Redistribution, sublicensing and derivative works remain subject to Section 2. We recommend including the complete LICENSE from the same version to carry those notices. Separately licensed third-party materials remain subject to their own terms. The license text governs.
+
+Copyright (c) 2026 lamzhao0315 (烧肉)
+
+When reusing the templates, keep the full notice in [templates/THIRD_PARTY_NOTICES.md](./templates/THIRD_PARTY_NOTICES.md).
 
 The game's own design, code, art, audio, and procured or collaborative content are handled according to actual ownership, contracts, and applicable licenses. A team may make a separate license statement only for the parts it has the right to license.
+
+### How the kit was developed
+
+The maintainer defined the workflow and reviewed the kit. Several AI tools helped draft, revise, translate and organize the guides, templates and checklists. Grok helped coordinate drafting and revision of some documents and assisted with editing and release preparation. A cloud agent it coordinated wrote some initial drafts. Development of the bundled workbench involved Gemini early on and ChatGPT and Codex in later iterations.

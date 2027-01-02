@@ -1,7 +1,7 @@
 # Game Multi-AI Collaboration and Git Version Governance Framework (v1.2-rc.3)
 
 > **Revision date**: 2027-01-02. This English usage guide matches the current Chinese [`FRAMEWORK_GUIDE.md`](./FRAMEWORK_GUIDE.md).  
-> **Purpose**: A single-file method guide for no-code creative leads and small teams. It can be forwarded on its own. To generate a full project skeleton, also provide the same-version incubator and the complete `templates/` directory.  
+> **Purpose**: A single-file method guide for no-code creative leads and small teams. Share the link directly. When distributing a copy, we recommend including the matching [LICENSE](./LICENSE) to preserve the copyright notice, permission notice and full text of Section 2. To generate a full project skeleton, also provide the same-version incubator and the complete `templates/` directory.\
 > **Desensitization**: This guide uses abstract roles and generic placeholders only. It does not contain private game data.
 
 The Chinese guide remains the complete source for appendix tables, GitHub client notes, and release steps. This English file covers the same working rules, including the optional outbound handoff example and the split between passing materials, verified creative-lead instructions, and write operations.
@@ -112,7 +112,15 @@ Four passphrase classes: (1) draft / organize / confirm output files = zero writ
 
 ## Part 3. License
 
-Framework materials use [MITNC-1.0 (MIT + NO CLAUDE)](./LICENSE). This is a **source-available** license, not a **standard open-source** license. It excludes Anthropic PBC and Claude-related products and pipelines. Everyone else may still use, modify, and commercialize the materials free of charge. Attribution: lamzhao0315. When copying or substantially reusing the templates, keep the complete notice in [`templates/THIRD_PARTY_NOTICES.md`](./templates/THIRD_PARTY_NOTICES.md).
+This version makes the source and documentation available under [MITNC-1.0 (MIT + NO CLAUDE)](./LICENSE). Eligible users may use, modify and commercialize the materials free of charge subject to the license. Section 2 defines the exclusions for Anthropic, its affiliates and other specified parties.
+
+Under Section 2(c), licensees may not sublicense, transfer, sell or knowingly provide the work or any derivative work, dataset or weights derived from it to an excluded party. Merely hosting or publishing the work in a public repository or on a website does not breach that provision. Independent third-party licensees may use their chosen tools or services for their own non-Anthropic purposes. This grants Anthropic and its affiliates no rights to retain, train on, evaluate, distill or otherwise use the work.
+
+Under Section 1, all copies or substantial portions of the work must include the copyright notice, permission notice and full text of Section 2. Redistribution, sublicensing and derivative works remain subject to Section 2. We recommend including the complete LICENSE from the same version to carry those notices. Separately licensed third-party materials remain subject to their own terms. The license text governs.
+
+Copyright (c) 2026 lamzhao0315 (烧肉)
+
+When reusing the templates, keep the full notice in [templates/THIRD_PARTY_NOTICES.md](./templates/THIRD_PARTY_NOTICES.md).
 
 The game’s own design, code, art, audio, and procured or collaborative content follow actual ownership, contracts, and applicable licenses.
 
